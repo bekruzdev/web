@@ -1,0 +1,120 @@
+        * {
+            font-family: sans-serif;
+            box-sizing: border-box;
+        }
+
+        .container {
+            width: 1440px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        body {
+            padding: 0;
+            margin: 0;
+        }
+
+        .header {
+            width: 100%;
+            padding: 10px 150px;
+            background-color: #74c69d;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+
+        .header__menu {
+            list-style-type: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        .header__link {
+            text-decoration: none;
+            color: white;
+        }
+
+        .works {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 50px;
+            padding: 20px 300px;
+        }
+
+        .works__text {
+            text-align: center;
+            width: 500px;
+        }
+
+        .works__subtitle {
+            margin-top: 50px;
+            color: #74c69d;
+            font-weight: 900;
+            font-size: larger;
+            letter-spacing: 5px;
+        }
+
+        .works__name {
+            margin-top: 20px;
+            font-size: 40px;
+            font-weight: bolder;
+        }
+
+        .works__koment {
+            margin-top: 40px;
+            font-size: 30px;
+            margin-bottom: 20px;
+        }
+
+        .works__images {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 55px;
+            padding: 10px 100px;
+        }
+
+        .works__img {
+            min-width: 555px;
+        }
+
+        .btn__dark {
+            margin-bottom: 10px;
+            width: 170px;
+            height: 48px;
+            border: black;
+            color: white;
+            background-color: black;
+            border-radius: 2px;
+
+        }
+
+        .footer {
+            background-color: #74c69d;
+            height: 60px;
+            font-size: large;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+        }
+
+        .menu-btn {
+            display: none;
+        }
+
+        @media screen and (max-width: 1990px) {
+            .header__link {
+                display: none;
+            }
+
+            .menu-btn {
+                display: block;
+                color: white;
+                font-size: 30px;
+            }
+        }
+
+       
